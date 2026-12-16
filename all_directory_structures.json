@@ -1406,6 +1406,39 @@
                   "https://dl2.sermoviedown.pw/Movies/2026/How.to.Make.a.Killing/How.to.Make.a.Killing.2026.720p.10bit.WEB-DL.6CH.x265.HEVC.PSA.SoftSub.Sermovie.mkv"
                 ]
               },
+              "I.Play.Rocky/": {
+                "url": "https://dl2.sermoviedown.pw/Movies/2026/I.Play.Rocky/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl2.sermoviedown.pw/Movies/2026/I.Play.Rocky/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl2.sermoviedown.pw/Movies/2026/I.Play.Rocky/Sub/I.Play.Rocky.2026.srt"
+                    ]
+                  },
+                  "Web-Dl/": {
+                    "url": "https://dl2.sermoviedown.pw/Movies/2026/I.Play.Rocky/Web-Dl/",
+                    "folders": {
+                      "1080/": {
+                        "url": "https://dl2.sermoviedown.pw/Movies/2026/I.Play.Rocky/Web-Dl/1080/",
+                        "folders": {},
+                        "files": [
+                          "https://dl2.sermoviedown.pw/Movies/2026/I.Play.Rocky/Web-Dl/1080/I.Play.Rocky.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720/": {
+                        "url": "https://dl2.sermoviedown.pw/Movies/2026/I.Play.Rocky/Web-Dl/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl2.sermoviedown.pw/Movies/2026/I.Play.Rocky/Web-Dl/720/I.Play.Rocky.2026.720p.10bit.WEB-DL.6CH.x265.PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
               "I.Swear/": {
                 "url": "https://dl2.sermoviedown.pw/Movies/2026/I.Swear/",
                 "folders": {},
@@ -1661,6 +1694,39 @@
                   "https://dl2.sermoviedown.pw/Movies/2026/Project.Hail.Mary/Project.Hail.Mary.2026.IMAX.720p.WEBRip.x264.AAC-YTS.SoftSub.Sermovie.mkv",
                   "https://dl2.sermoviedown.pw/Movies/2026/Project.Hail.Mary/Project.Hail.Mary.srt"
                 ]
+              },
+              "Proxies/": {
+                "url": "https://dl2.sermoviedown.pw/Movies/2026/Proxies/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl2.sermoviedown.pw/Movies/2026/Proxies/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl2.sermoviedown.pw/Movies/2026/Proxies/Sub/Proxies.2026.srt"
+                    ]
+                  },
+                  "Web/": {
+                    "url": "https://dl2.sermoviedown.pw/Movies/2026/Proxies/Web/",
+                    "folders": {
+                      "1080/": {
+                        "url": "https://dl2.sermoviedown.pw/Movies/2026/Proxies/Web/1080/",
+                        "folders": {},
+                        "files": [
+                          "https://dl2.sermoviedown.pw/Movies/2026/Proxies/Web/1080/Proxies.2026.1080p.WEB-DL.x264.6CH.YIFY.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720/": {
+                        "url": "https://dl2.sermoviedown.pw/Movies/2026/Proxies/Web/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl2.sermoviedown.pw/Movies/2026/Proxies/Web/720/Proxies.2026.720p.WEB-DL.x264.YIFY.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
               },
               "Queen.At.Sea/": {
                 "url": "https://dl2.sermoviedown.pw/Movies/2026/Queen.At.Sea/",
@@ -3353,7 +3419,8 @@
                           "https://dl2.sermoviedown.pw/Series/2024/Animal.Control/S05/720x265/Animal.Control.S05E06.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl2.sermoviedown.pw/Series/2024/Animal.Control/S05/720x265/Animal.Control.S05E07.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl2.sermoviedown.pw/Series/2024/Animal.Control/S05/720x265/Animal.Control.S05E08.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
-                          "https://dl2.sermoviedown.pw/Series/2024/Animal.Control/S05/720x265/Animal.Control.S05E09.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
+                          "https://dl2.sermoviedown.pw/Series/2024/Animal.Control/S05/720x265/Animal.Control.S05E09.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
+                          "https://dl2.sermoviedown.pw/Series/2024/Animal.Control/S05/720x265/Animal.Control.S05E10.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
                         ]
                       }
                     },
@@ -5063,7 +5130,8 @@
                           "https://dl2.sermoviedown.pw/Series/2024/Elsbeth/S04/720x265/Elsbeth.S04E04.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl2.sermoviedown.pw/Series/2024/Elsbeth/S04/720x265/Elsbeth.S04E05.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl2.sermoviedown.pw/Series/2024/Elsbeth/S04/720x265/Elsbeth.S04E06.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
-                          "https://dl2.sermoviedown.pw/Series/2024/Elsbeth/S04/720x265/Elsbeth.S04E07.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
+                          "https://dl2.sermoviedown.pw/Series/2024/Elsbeth/S04/720x265/Elsbeth.S04E07.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
+                          "https://dl2.sermoviedown.pw/Series/2024/Elsbeth/S04/720x265/Elsbeth.S04E08.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
                         ]
                       }
                     },
@@ -8131,7 +8199,9 @@
                         "folders": {},
                         "files": [
                           "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/1080x265/Only.Murders.in.the.Building.S06E01.1080p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/1080x265/Only.Murders.in.the.Building.S06E02.1080p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/1080x265/Only.Murders.in.the.Building.S06E02.1080p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/1080x265/Only.Murders.in.the.Building.S06E03.1080p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/1080x265/Only.Murders.in.the.Building.S06E04.1080p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       },
                       "720x265/": {
@@ -8139,7 +8209,9 @@
                         "folders": {},
                         "files": [
                           "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/720x265/Only.Murders.in.the.Building.S06E01.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/720x265/Only.Murders.in.the.Building.S06E02.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/720x265/Only.Murders.in.the.Building.S06E02.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/720x265/Only.Murders.in.the.Building.S06E03.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/S6/720x265/Only.Murders.in.the.Building.S06E04.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -8150,7 +8222,9 @@
                     "folders": {},
                     "files": [
                       "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/Sub/Only.Murders.in.the.Building.S06E01.srt",
-                      "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/Sub/Only.Murders.in.the.Building.S06E02.srt"
+                      "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/Sub/Only.Murders.in.the.Building.S06E02.srt",
+                      "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/Sub/Only.Murders.in.the.Building.S06E03.srt",
+                      "https://dl2.sermoviedown.pw/Series/2024/Only.Murders.in.the.Building/Sub/Only.Murders.in.the.Building.S06E04.srt"
                     ]
                   }
                 },
@@ -17449,6 +17523,32 @@
                   "https://dl3.sermoviedown.pw/Movies/2026/Tuner/Tuner.2025.10bit.720p.x265.WEB-DL.6CH.PSA.SoftSub.Sermovie.mkv"
                 ]
               },
+              "Victorian.Psycho/": {
+                "url": "https://dl3.sermoviedown.pw/Movies/2026/Victorian.Psycho/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl3.sermoviedown.pw/Movies/2026/Victorian.Psycho/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl3.sermoviedown.pw/Movies/2026/Victorian.Psycho/Sub/Victorian.Psycho.2026.srt"
+                    ]
+                  },
+                  "Web/": {
+                    "url": "https://dl3.sermoviedown.pw/Movies/2026/Victorian.Psycho/Web/",
+                    "folders": {
+                      "720/": {
+                        "url": "https://dl3.sermoviedown.pw/Movies/2026/Victorian.Psycho/Web/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl3.sermoviedown.pw/Movies/2026/Victorian.Psycho/Web/720/Victorian.Psycho.2026.720p.WEB-DL.x264.YIFY.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
               "Wild.London/": {
                 "url": "https://dl3.sermoviedown.pw/Movies/2026/Wild.London/",
                 "folders": {},
@@ -19983,7 +20083,8 @@
                           "https://dl3.sermoviedown.pw/Series/2025/The.Graham.Norton.Show/S34/720x265/The.Graham.Norton.Show.S34E08.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2025/The.Graham.Norton.Show/S34/720x265/The.Graham.Norton.Show.S34E09.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2025/The.Graham.Norton.Show/S34/720x265/The.Graham.Norton.Show.S34E10.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2025/The.Graham.Norton.Show/S34/720x265/The.Graham.Norton.Show.S34E11.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2025/The.Graham.Norton.Show/S34/720x265/The.Graham.Norton.Show.S34E11.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2025/The.Graham.Norton.Show/S34/720x265/The.Graham.Norton.Show.S34E12.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
                         ]
                       }
                     },
@@ -20764,7 +20865,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/Aoashi/S2/720/Aoashi.S02E07.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Aoashi/S2/720/Aoashi.S02E08.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Aoashi/S2/720/Aoashi.S02E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/Aoashi/S2/720/Aoashi.S02E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/Aoashi/S2/720/Aoashi.S02E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/Aoashi/S2/720/Aoashi.S02E11.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -20792,7 +20894,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/Black.Clover/S2/720/Black.Clover.S02E07.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Black.Clover/S2/720/Black.Clover.S02E08.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Black.Clover/S2/720/Black.Clover.S02E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/Black.Clover/S2/720/Black.Clover.S02E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/Black.Clover/S2/720/Black.Clover.S02E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/Black.Clover/S2/720/Black.Clover.S02E11.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -21007,7 +21110,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/Dragon.Ball.Super.Beerus/S1/720/Dragon.Ball.Super.Beerus.S01E06.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Dragon.Ball.Super.Beerus/S1/720/Dragon.Ball.Super.Beerus.S01E07.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Dragon.Ball.Super.Beerus/S1/720/Dragon.Ball.Super.Beerus.S01E08.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/Dragon.Ball.Super.Beerus/S1/720/Dragon.Ball.Super.Beerus.S01E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/Dragon.Ball.Super.Beerus/S1/720/Dragon.Ball.Super.Beerus.S01E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/Dragon.Ball.Super.Beerus/S1/720/Dragon.Ball.Super.Beerus.S01E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -21034,7 +21138,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/Even.the.Student.Council.Has.Its.Holes/S1/720/Even.the.Student.Council.Has.Its.Holes.S01E06.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Even.the.Student.Council.Has.Its.Holes/S1/720/Even.the.Student.Council.Has.Its.Holes.S01E07.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Even.the.Student.Council.Has.Its.Holes/S1/720/Even.the.Student.Council.Has.Its.Holes.S01E08.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/Even.the.Student.Council.Has.Its.Holes/S1/720/Even.the.Student.Council.Has.Its.Holes.S01E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/Even.the.Student.Council.Has.Its.Holes/S1/720/Even.the.Student.Council.Has.Its.Holes.S01E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/Even.the.Student.Council.Has.Its.Holes/S1/720/Even.the.Student.Council.Has.Its.Holes.S01E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -21087,7 +21192,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/Firefly.Wedding/S1/720/Firefly.Wedding.S01E06.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Firefly.Wedding/S1/720/Firefly.Wedding.S01E07.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Firefly.Wedding/S1/720/Firefly.Wedding.S01E08.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/Firefly.Wedding/S1/720/Firefly.Wedding.S01E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/Firefly.Wedding/S1/720/Firefly.Wedding.S01E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/Firefly.Wedding/S1/720/Firefly.Wedding.S01E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -21441,7 +21547,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/Overgeared/S1/720/Overgeared.S01E08.720p.WEB-DL.x264.SoftSub.AvaMovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Overgeared/S1/720/Overgeared.S01E09.720p.WEB-DL.x264.SoftSub.AvaMovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Overgeared/S1/720/Overgeared.S01E10.720p.WEB-DL.x264.SoftSub.AvaMovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/Overgeared/S1/720/Overgeared.S01E11.720p.WEB-DL.x264.SoftSub.AvaMovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/Overgeared/S1/720/Overgeared.S01E11.720p.WEB-DL.x264.SoftSub.AvaMovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/Overgeared/S1/720/Overgeared.S01E12.720p.WEB-DL.x264.SoftSub.AvaMovie.mkv"
                         ]
                       }
                     },
@@ -21494,7 +21601,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/Reincarnated.as.a.Sword/S2/720/Reincarnated.as.a.Sword.S02E07.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Reincarnated.as.a.Sword/S2/720/Reincarnated.as.a.Sword.S02E08.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Reincarnated.as.a.Sword/S2/720/Reincarnated.as.a.Sword.S02E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/Reincarnated.as.a.Sword/S2/720/Reincarnated.as.a.Sword.S02E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/Reincarnated.as.a.Sword/S2/720/Reincarnated.as.a.Sword.S02E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/Reincarnated.as.a.Sword/S2/720/Reincarnated.as.a.Sword.S02E11.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -21693,7 +21801,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/Tank.Chair/S1/720/Tank.Chair.S01E07.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Tank.Chair/S1/720/Tank.Chair.S01E08.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Tank.Chair/S1/720/Tank.Chair.S01E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/Tank.Chair/S1/720/Tank.Chair.S01E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/Tank.Chair/S1/720/Tank.Chair.S01E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/Tank.Chair/S1/720/Tank.Chair.S01E11.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -21784,7 +21893,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System/S1/720/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System.S01E20.720p.WEB-DL.x264.SoftSub.AvaMovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System/S1/720/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System.S01E21.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System/S1/720/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System.S01E22.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System/S1/720/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System.S01E23.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System/S1/720/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System.S01E23.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System/S1/720/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System.S01E24.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -21856,7 +21966,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/The.Ramparts.of.Ice/S2/720/The.Ramparts.of.Ice.S02E07.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/The.Ramparts.of.Ice/S2/720/The.Ramparts.of.Ice.S02E08.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/The.Ramparts.of.Ice/S2/720/The.Ramparts.of.Ice.S02E09.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/The.Ramparts.of.Ice/S2/720/The.Ramparts.of.Ice.S02E10.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/The.Ramparts.of.Ice/S2/720/The.Ramparts.of.Ice.S02E10.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/The.Ramparts.of.Ice/S2/720/The.Ramparts.of.Ice.S02E11.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -21990,7 +22101,8 @@
                           "https://dl3.sermoviedown.pw/Series/2026/Tokyo.Revengers/S4/720/Tokyo.Revengers.S04E07.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Tokyo.Revengers/S4/720/Tokyo.Revengers.S04E08.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl3.sermoviedown.pw/Series/2026/Tokyo.Revengers/S4/720/Tokyo.Revengers.S04E09.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl3.sermoviedown.pw/Series/2026/Tokyo.Revengers/S4/720/Tokyo.Revengers.S04E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl3.sermoviedown.pw/Series/2026/Tokyo.Revengers/S4/720/Tokyo.Revengers.S04E10.720p.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl3.sermoviedown.pw/Series/2026/Tokyo.Revengers/S4/720/Tokyo.Revengers.S04E11.720p.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -24167,6 +24279,40 @@
                   "https://dl4.sermoviedown.pw/Movies/2026/I.Love.Boosters/I.Love.Boosters.2026.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.Sermovie.mkv",
                   "https://dl4.sermoviedown.pw/Movies/2026/I.Love.Boosters/I.Love.Boosters.2026.720p.10bit.WEBRip.6CH.x265.HEVC-PSA.Sermovie.mkv"
                 ]
+              },
+              "In.Waves/": {
+                "url": "https://dl4.sermoviedown.pw/Movies/2026/In.Waves/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl4.sermoviedown.pw/Movies/2026/In.Waves/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl4.sermoviedown.pw/Movies/2026/In.Waves/Sub/English%20%28SDH%29.eng.HI.srt",
+                      "https://dl4.sermoviedown.pw/Movies/2026/In.Waves/Sub/In%20Waves%202026.srt"
+                    ]
+                  },
+                  "Web/": {
+                    "url": "https://dl4.sermoviedown.pw/Movies/2026/In.Waves/Web/",
+                    "folders": {
+                      "1080/": {
+                        "url": "https://dl4.sermoviedown.pw/Movies/2026/In.Waves/Web/1080/",
+                        "folders": {},
+                        "files": [
+                          "https://dl4.sermoviedown.pw/Movies/2026/In.Waves/Web/1080/In.Waves.2026.1080p.WEBRip.x264.AAC-YTS.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720/": {
+                        "url": "https://dl4.sermoviedown.pw/Movies/2026/In.Waves/Web/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl4.sermoviedown.pw/Movies/2026/In.Waves/Web/720/In.Waves.2026.720p.WEBRip.x264.AAC-YTS.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
               },
               "Insidious.Out.of.the.Further/": {
                 "url": "https://dl4.sermoviedown.pw/Movies/2026/Insidious.Out.of.the.Further/",
@@ -26615,7 +26761,8 @@
                           "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/S4/720x265/The.Gilded.Age.S04E03.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/S4/720x265/The.Gilded.Age.S04E04.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/S4/720x265/The.Gilded.Age.S04E05.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/S4/720x265/The.Gilded.Age.S04E06.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/S4/720x265/The.Gilded.Age.S04E06.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/S4/720x265/The.Gilded.Age.S04E07.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -26627,7 +26774,8 @@
                     "files": [
                       "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/Sub/The.Gilded.Age.S04E01.srt",
                       "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/Sub/The.Gilded.Age.S04E03..srt",
-                      "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/Sub/The.Gilded.Age.S04E04.srt"
+                      "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/Sub/The.Gilded.Age.S04E04.srt",
+                      "https://dl4.sermoviedown.pw/Series/2023/The.Gilded.Age/Sub/The.Gilded.Age.S04E07.srt"
                     ]
                   }
                 },
@@ -27054,7 +27202,8 @@
                           "https://dl4.sermoviedown.pw/Series/2023/The.Simpsons/S38/720x265/The.Simpsons.S38E07.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2023/The.Simpsons/S38/720x265/The.Simpsons.S38E08.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2023/The.Simpsons/S38/720x265/The.Simpsons.S38E09.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
-                          "https://dl4.sermoviedown.pw/Series/2023/The.Simpsons/S38/720x265/The.Simpsons.S38E10.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
+                          "https://dl4.sermoviedown.pw/Series/2023/The.Simpsons/S38/720x265/The.Simpsons.S38E10.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2023/The.Simpsons/S38/720x265/The.Simpsons.S38E11.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
                         ]
                       }
                     },
@@ -27224,7 +27373,9 @@
                           "https://dl4.sermoviedown.pw/Series/2024/Blue.Box/S2/720/Blue.Box.S02E05.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2024/Blue.Box/S2/720/Blue.Box.S02E06.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2024/Blue.Box/S2/720/Blue.Box.S02E07.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv",
-                          "https://dl4.sermoviedown.pw/Series/2024/Blue.Box/S2/720/Blue.Box.S02E08.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv"
+                          "https://dl4.sermoviedown.pw/Series/2024/Blue.Box/S2/720/Blue.Box.S02E08.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2024/Blue.Box/S2/720/Blue.Box.S02E09.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2024/Blue.Box/S2/720/Blue.Box.S02E10.720p.NF.WEB-DL.x264.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -29403,7 +29554,8 @@
                           "https://dl4.sermoviedown.pw/Series/2025/The.Apothecary.Diaries/S3/1080x265/The.Apothecary.Diaries.S03E07.1080p.WEB-DL.10bit.x265.ASW.SoftSub.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2025/The.Apothecary.Diaries/S3/1080x265/The.Apothecary.Diaries.S03E08.1080p.WEB-DL.10bit.x265.ASW.SoftSub.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2025/The.Apothecary.Diaries/S3/1080x265/The.Apothecary.Diaries.S03E09.1080p.WEB-DL.10bit.x265.ASW.SoftSub.Sermovie.mkv",
-                          "https://dl4.sermoviedown.pw/Series/2025/The.Apothecary.Diaries/S3/1080x265/The.Apothecary.Diaries.S03E10.1080p.WEB-DL.10bit.x265.ASW.SoftSub.Sermovie.mkv"
+                          "https://dl4.sermoviedown.pw/Series/2025/The.Apothecary.Diaries/S3/1080x265/The.Apothecary.Diaries.S03E10.1080p.WEB-DL.10bit.x265.ASW.SoftSub.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2025/The.Apothecary.Diaries/S3/1080x265/The.Apothecary.Diaries.S03E11.1080p.WEB-DL.10bit.x265.ASW.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -30003,6 +30155,41 @@
                           "https://dl4.sermoviedown.pw/Series/2026/Furious/S1/720/Furious.S01E06.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2026/Furious/S1/720/Furious.S01E07.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl4.sermoviedown.pw/Series/2026/Furious/S1/720/Furious.S01E08.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
+              "Garfield/": {
+                "url": "https://dl4.sermoviedown.pw/Series/2026/Garfield/",
+                "folders": {
+                  "S1/": {
+                    "url": "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/",
+                    "folders": {
+                      "720/": {
+                        "url": "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E01.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E02.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E03.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E04.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E05.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E06.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E07.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E08.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E09.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E10.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E11.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E12.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E13.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E14.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E15.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E16.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl4.sermoviedown.pw/Series/2026/Garfield/S1/720/Garfield.2026.S01E17.720p.HEVC.x265-MeGusta.Sermovie.mkv"
                         ]
                       }
                     },
@@ -33203,6 +33390,39 @@
                 },
                 "files": []
               },
+              "Batman.Knightfall.Vol.2.Knightquest/": {
+                "url": "https://dl5.sermoviedown.pw/Movies/2026/Batman.Knightfall.Vol.2.Knightquest/",
+                "folders": {
+                  "BluRay/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/Batman.Knightfall.Vol.2.Knightquest/BluRay/",
+                    "folders": {
+                      "1080/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/Batman.Knightfall.Vol.2.Knightquest/BluRay/1080/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/Batman.Knightfall.Vol.2.Knightquest/BluRay/1080/Batman.Knightfall.Part.2.Knightquest.2026.m1080p.BluRay.x264-GeneMige.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/Batman.Knightfall.Vol.2.Knightquest/BluRay/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/Batman.Knightfall.Vol.2.Knightquest/BluRay/720/Batman.Knightfall.Part.2.Knightquest.2026.m720p.BluRay.x264-GeneMige.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  },
+                  "Sub/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/Batman.Knightfall.Vol.2.Knightquest/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl5.sermoviedown.pw/Movies/2026/Batman.Knightfall.Vol.2.Knightquest/Sub/Batman%20Knightfall%20Part%202%20%20Knig.srt"
+                    ]
+                  }
+                },
+                "files": []
+              },
               "CvA/": {
                 "url": "https://dl5.sermoviedown.pw/Movies/2026/CvA/",
                 "folders": {
@@ -33645,6 +33865,39 @@
                 },
                 "files": []
               },
+              "Mouse/": {
+                "url": "https://dl5.sermoviedown.pw/Movies/2026/Mouse/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/Mouse/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl5.sermoviedown.pw/Movies/2026/Mouse/Sub/Mouse.srt"
+                    ]
+                  },
+                  "WEB/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/Mouse/WEB/",
+                    "folders": {
+                      "1080/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/Mouse/WEB/1080/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/Mouse/WEB/1080/Mouse.2026.1080p.WEBRip.x264.AAC5.1-YTS.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/Mouse/WEB/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/Mouse/WEB/720/Mouse.2026.720p.WEBRip.x264.AAC5.1-YTS.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
               "One.Night.Only/": {
                 "url": "https://dl5.sermoviedown.pw/Movies/2026/One.Night.Only/",
                 "folders": {
@@ -33703,6 +33956,39 @@
                         "folders": {},
                         "files": [
                           "https://dl5.sermoviedown.pw/Movies/2026/Onslaught/Web-Dl/720/Onslaught.2026.720p.WEB-DL.x264.AAC.YTS.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
+              "Paper.Tiger/": {
+                "url": "https://dl5.sermoviedown.pw/Movies/2026/Paper.Tiger/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/Paper.Tiger/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl5.sermoviedown.pw/Movies/2026/Paper.Tiger/Sub/Paper.Tiger.2026.srt"
+                    ]
+                  },
+                  "Web/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/Paper.Tiger/Web/",
+                    "folders": {
+                      "1080x265/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/Paper.Tiger/Web/1080x265/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/Paper.Tiger/Web/1080x265/Paper.Tiger.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720x265/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/Paper.Tiger/Web/720x265/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/Paper.Tiger/Web/720x265/Paper.Tiger.2026.720p.10bit.WEB-DL.6CH.x265.PSA.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -34075,6 +34361,39 @@
                         "folders": {},
                         "files": [
                           "https://dl5.sermoviedown.pw/Movies/2026/The.Odyssey.The.Making.Of.An.Epic/Web-Dl/720/The.Odyssey.The.Making.Of.An.Epic.2026.720p.WEBRip.x264.AAC-YTS.Sermovie.mp4"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
+              "The.Only.Living.Pickpocket.In.New.York/": {
+                "url": "https://dl5.sermoviedown.pw/Movies/2026/The.Only.Living.Pickpocket.In.New.York/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/The.Only.Living.Pickpocket.In.New.York/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl5.sermoviedown.pw/Movies/2026/The.Only.Living.Pickpocket.In.New.York/Sub/The.Only.Living.Pickpocket.in.New.York.2026.srt"
+                    ]
+                  },
+                  "Web/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/The.Only.Living.Pickpocket.In.New.York/Web/",
+                    "folders": {
+                      "1080x265/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/The.Only.Living.Pickpocket.In.New.York/Web/1080x265/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/The.Only.Living.Pickpocket.In.New.York/Web/1080x265/The.Only.Living.Pickpocket.in.New.York.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/The.Only.Living.Pickpocket.In.New.York/Web/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/The.Only.Living.Pickpocket.In.New.York/Web/720/The.Only.Living.Pickpocket.In.New.York.2026.720p.WEBRip.x264.AAC-YTS.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -36236,7 +36555,8 @@
                         "files": [
                           "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/1080x265/Yellowjackets.S04E01.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/1080x265/Yellowjackets.S04E02.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/1080x265/Yellowjackets.S04E03.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/1080x265/Yellowjackets.S04E03.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/1080x265/Yellowjackets.S04E04.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       },
                       "720x265/": {
@@ -36245,7 +36565,8 @@
                         "files": [
                           "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/720x265/Yellowjackets.S04E01.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/720x265/Yellowjackets.S04E02.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/720x265/Yellowjackets.S04E03.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/720x265/Yellowjackets.S04E03.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/720x265/Yellowjackets.S04E04.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       },
                       "Sub/": {
@@ -36254,7 +36575,8 @@
                         "files": [
                           "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/Sub/Yellowjackets.S04E01.srt",
                           "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/Sub/Yellowjackets.S04E02.srt",
-                          "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/Sub/Yellowjackets.S04E03.srt"
+                          "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/Sub/Yellowjackets.S04E03.srt",
+                          "https://dl5.sermoviedown.pw/Series/2021/Yellowjackets/S04/Sub/Yellowjackets.S04E04.srt"
                         ]
                       }
                     },
@@ -37474,7 +37796,8 @@
                           "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/1080x265/Tulsa.King.S04E05.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/1080x265/Tulsa.King.S04E06.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/1080x265/Tulsa.King.S04E07.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/1080x265/Tulsa.King.S04E08.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/1080x265/Tulsa.King.S04E08.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/1080x265/Tulsa.King.S04E09.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       },
                       "720x265/": {
@@ -37488,7 +37811,8 @@
                           "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/720x265/Tulsa.King.S04E05.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/720x265/Tulsa.King.S04E06.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/720x265/Tulsa.King.S04E07.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/720x265/Tulsa.King.S04E08.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/720x265/Tulsa.King.S04E08.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/S4/720x265/Tulsa.King.S04E09.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -37505,7 +37829,8 @@
                       "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/Sub/Tulsa.King.S04E05.srt",
                       "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/Sub/Tulsa.King.S04E06.srt",
                       "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/Sub/Tulsa.King.S04E07.srt",
-                      "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/Sub/Tulsa.King.S04E08.srt"
+                      "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/Sub/Tulsa.King.S04E08.srt",
+                      "https://dl5.sermoviedown.pw/Series/2023/Tulsa.King/Sub/Tulsa.King.S04E09.srt"
                     ]
                   }
                 },
@@ -38733,7 +39058,8 @@
                       "https://dl5.sermoviedown.pw/Series/2024/Saturday.Night.Live/S52/Saturday.Night.Live.S52E03.Shane.Gillis.720p.HEVC.x265-MeGusta.Sermovie.mkv",
                       "https://dl5.sermoviedown.pw/Series/2024/Saturday.Night.Live/S52/Saturday.Night.Live.S52E04.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                       "https://dl5.sermoviedown.pw/Series/2024/Saturday.Night.Live/S52/Saturday.Night.Live.S52E05.Druski.720p.HEVC.x265-MeGusta.Sermovie.mkv",
-                      "https://dl5.sermoviedown.pw/Series/2024/Saturday.Night.Live/S52/Saturday.Night.Live.S52E07.Amanda.Seyfried-Don.Toliver.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
+                      "https://dl5.sermoviedown.pw/Series/2024/Saturday.Night.Live/S52/Saturday.Night.Live.S52E07.Amanda.Seyfried-Don.Toliver.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
+                      "https://dl5.sermoviedown.pw/Series/2024/Saturday.Night.Live/S52/Saturday.Night.Live.S52E08.Robert.De.Niro-Slayyyter.720p.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
                     ]
                   }
                 },
@@ -41097,7 +41423,8 @@
                           "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/720x265/The.Institute.2025.S02E02.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/720x265/The.Institute.2025.S02E03.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/720x265/The.Institute.2025.S02E04.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/720x265/The.Institute.2025.S02E05.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/720x265/The.Institute.2025.S02E05.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/720x265/The.Institute.2025.S02E06.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       },
                       "Sub/": {
@@ -41108,7 +41435,8 @@
                           "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/Sub/The.Institute.2025.S02E02.srt",
                           "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/Sub/The.Institute.2025.S02E03.fa.srt",
                           "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/Sub/The.Institute.2025.S02E04.srt",
-                          "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/Sub/The.Institute.2025.S02E05.fa.srt"
+                          "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/Sub/The.Institute.2025.S02E05.fa.srt",
+                          "https://dl5.sermoviedown.pw/Series/2025/The.Institute/S2/Sub/The.Institute.2025.S02E06.fa.srt"
                         ]
                       }
                     },
@@ -41677,7 +42005,8 @@
                           "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/1080x265/12.12.12.S01E02.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/1080x265/12.12.12.S01E03.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/1080x265/12.12.12.S01E04.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/1080x265/12.12.12.S01E05.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/1080x265/12.12.12.S01E05.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/1080x265/12.12.12.S01E06.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       },
                       "720x265/": {
@@ -41688,7 +42017,8 @@
                           "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/720x265/12.12.12.S01E02.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/720x265/12.12.12.S01E03.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/720x265/12.12.12.S01E04.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/720x265/12.12.12.S01E05.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/720x265/12.12.12.S01E05.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl5.sermoviedown.pw/Series/2026/12.12.12/S1/720x265/12.12.12.S01E06.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -41702,7 +42032,8 @@
                       "https://dl5.sermoviedown.pw/Series/2026/12.12.12/Sub/12.12.12.S01E02.srt",
                       "https://dl5.sermoviedown.pw/Series/2026/12.12.12/Sub/12.12.12.S01E03.srt",
                       "https://dl5.sermoviedown.pw/Series/2026/12.12.12/Sub/12.12.12.S01E04.srt",
-                      "https://dl5.sermoviedown.pw/Series/2026/12.12.12/Sub/12.12.12.S01E05.srt"
+                      "https://dl5.sermoviedown.pw/Series/2026/12.12.12/Sub/12.12.12.S01E05.srt",
+                      "https://dl5.sermoviedown.pw/Series/2026/12.12.12/Sub/12.12.12.S01E06.srt"
                     ]
                   }
                 },
@@ -43347,7 +43678,9 @@
                         "folders": {},
                         "files": [
                           "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/S1/720x265/Sacred.Jewel.S01E01.720p.HEVC.x265-MeGusta.Sermovie.mkv",
-                          "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/S1/720x265/Sacred.Jewel.S01E02.720p.HEVC.x265-MeGusta.Sermovie.mkv"
+                          "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/S1/720x265/Sacred.Jewel.S01E02.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/S1/720x265/Sacred.Jewel.S01E03.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/S1/720x265/Sacred.Jewel.S01E04.720p.HEVC.x265-MeGusta.Sermovie.mkv"
                         ]
                       }
                     },
@@ -43358,7 +43691,9 @@
                     "folders": {},
                     "files": [
                       "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/Sub/Sacred.Jewel.S01E01.srt",
-                      "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/Sub/Sacred.Jewel.S01E02.srt"
+                      "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/Sub/Sacred.Jewel.S01E02.srt",
+                      "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/Sub/Sacred.Jewel.S01E03..srt",
+                      "https://dl5.sermoviedown.pw/Series/2026/Sacred.Jewel/Sub/Sacred.Jewel.S01E04..srt"
                     ]
                   }
                 },
@@ -46981,6 +47316,39 @@
                 },
                 "files": []
               },
+              "Bad.Day/": {
+                "url": "https://dl11.sermoviedown.pw/Movies/2026/Bad.Day/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl11.sermoviedown.pw/Movies/2026/Bad.Day/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl11.sermoviedown.pw/Movies/2026/Bad.Day/Sub/Bad.Day.2026.srt"
+                    ]
+                  },
+                  "Web/": {
+                    "url": "https://dl11.sermoviedown.pw/Movies/2026/Bad.Day/Web/",
+                    "folders": {
+                      "1080x265/": {
+                        "url": "https://dl11.sermoviedown.pw/Movies/2026/Bad.Day/Web/1080x265/",
+                        "folders": {},
+                        "files": [
+                          "https://dl11.sermoviedown.pw/Movies/2026/Bad.Day/Web/1080x265/Bad.Day.2026.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720x265/": {
+                        "url": "https://dl11.sermoviedown.pw/Movies/2026/Bad.Day/Web/720x265/",
+                        "folders": {},
+                        "files": [
+                          "https://dl11.sermoviedown.pw/Movies/2026/Bad.Day/Web/720x265/Bad.Day.2026.720p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
               "Coyote.vs.Acme/": {
                 "url": "https://dl11.sermoviedown.pw/Movies/2026/Coyote.vs.Acme/",
                 "folders": {
@@ -48040,6 +48408,7 @@
                         "folders": {},
                         "files": [
                           "https://dl11.sermoviedown.pw/Series/2023/Ghosts/S06/720x265/Ghosts.2021.S06E00.Halloween.6.The.Mirror.720p.HEVC.x265-MeGusta.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2023/Ghosts/S06/720x265/Ghosts.2021.S06E04.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2023/Ghosts/S06/720x265/Ghosts.US.S06E01.Halloween.6.The.Mirror.Part.1.720p.HEVC.x265-MeGusta.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2023/Ghosts/S06/720x265/Ghosts.US.S06E02.Halloween.6.The.Mirror.Part.2.720p.HEVC.x265-MeGusta.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2023/Ghosts/S06/720x265/Ghosts.US.S06E03.Died.Hard.A.Ghosts.Christmas.Special.Part.One.720p.HEVC.x265-MeGusta.Sermovie.mkv"
@@ -48628,7 +48997,10 @@
                           "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/1080x265/Percy.Jackson.and.the.Olympians.S03E02.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/1080x265/Percy.Jackson.and.the.Olympians.S03E03.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/1080x265/Percy.Jackson.and.the.Olympians.S03E04.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/1080x265/Percy.Jackson.and.the.Olympians.S03E05.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/1080x265/Percy.Jackson.and.the.Olympians.S03E05.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/1080x265/Percy.Jackson.and.the.Olympians.S03E06.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/1080x265/Percy.Jackson.and.the.Olympians.S03E07.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/1080x265/Percy.Jackson.and.the.Olympians.S03E08.1080p.10bit.WEB-DL.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       },
                       "720x265/": {
@@ -48639,7 +49011,10 @@
                           "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/720x265/Percy.Jackson.and.the.Olympians.S03E02.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/720x265/Percy.Jackson.and.the.Olympians.S03E03.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/720x265/Percy.Jackson.and.the.Olympians.S03E04.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
-                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/720x265/Percy.Jackson.and.the.Olympians.S03E05.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
+                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/720x265/Percy.Jackson.and.the.Olympians.S03E05.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/720x265/Percy.Jackson.and.the.Olympians.S03E06.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/720x265/Percy.Jackson.and.the.Olympians.S03E07.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/S03/720x265/Percy.Jackson.and.the.Olympians.S03E08.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
@@ -48653,7 +49028,10 @@
                       "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/Sub/Percy.Jackson.and.the.Olympians.S03E02.srt",
                       "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/Sub/Percy.Jackson.and.the.Olympians.S03E03.srt",
                       "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/Sub/Percy.Jackson.and.the.Olympians.S03E04..srt",
-                      "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/Sub/Percy.Jackson.and.the.Olympians.S03E05.srt"
+                      "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/Sub/Percy.Jackson.and.the.Olympians.S03E05.srt",
+                      "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/Sub/Percy.Jackson.and.the.Olympians.S03E06.srt",
+                      "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/Sub/Percy.Jackson.and.the.Olympians.S03E07.srt",
+                      "https://dl11.sermoviedown.pw/Series/2023/Percy.Jackson.and.the.Olympians/Sub/Percy.Jackson.and.the.Olympians.S03E08.srt"
                     ]
                   }
                 },
@@ -50280,7 +50658,8 @@
                           "https://dl11.sermoviedown.pw/Series/2025/Grimsburg/S3/720x265/Grimsburg.S03E07.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2025/Grimsburg/S3/720x265/Grimsburg.S03E08.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2025/Grimsburg/S3/720x265/Grimsburg.S03E09.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
-                          "https://dl11.sermoviedown.pw/Series/2025/Grimsburg/S3/720x265/Grimsburg.S03E10.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
+                          "https://dl11.sermoviedown.pw/Series/2025/Grimsburg/S3/720x265/Grimsburg.S03E10.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2025/Grimsburg/S3/720x265/Grimsburg.S03E11.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
                         ]
                       }
                     },
@@ -52683,7 +53062,8 @@
                           "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/1080x265/Nocturne.S01E04.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/1080x265/Nocturne.S01E05.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/1080x265/Nocturne.S01E06.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.Sermovie.mkv",
-                          "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/1080x265/Nocturne.S01E07.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.Sermovie.mkv"
+                          "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/1080x265/Nocturne.S01E07.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/1080x265/Nocturne.S01E08.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.Sermovie.mkv"
                         ]
                       },
                       "720x265/": {
@@ -52696,7 +53076,8 @@
                           "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/720x265/Nocturne.S01E04.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/720x265/Nocturne.S01E05.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/720x265/Nocturne.S01E06.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
-                          "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/720x265/Nocturne.S01E07.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
+                          "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/720x265/Nocturne.S01E07.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2026/Nocturne/S1/720x265/Nocturne.S01E08.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
                         ]
                       }
                     },
@@ -52712,7 +53093,8 @@
                       "https://dl11.sermoviedown.pw/Series/2026/Nocturne/Sub/Nocturne.S01E04.srt",
                       "https://dl11.sermoviedown.pw/Series/2026/Nocturne/Sub/Nocturne.S01E05.srt",
                       "https://dl11.sermoviedown.pw/Series/2026/Nocturne/Sub/Nocturne.S01E06.srt",
-                      "https://dl11.sermoviedown.pw/Series/2026/Nocturne/Sub/Nocturne.S01E07.srt"
+                      "https://dl11.sermoviedown.pw/Series/2026/Nocturne/Sub/Nocturne.S01E07.srt",
+                      "https://dl11.sermoviedown.pw/Series/2026/Nocturne/Sub/Nocturne.S01E08.srt"
                     ]
                   }
                 },
@@ -52996,7 +53378,8 @@
                           "https://dl11.sermoviedown.pw/Series/2026/Shetland/S11/720x265/Shetland.S11E01.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2026/Shetland/S11/720x265/Shetland.S11E02.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2026/Shetland/S11/720x265/Shetland.S11E03.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
-                          "https://dl11.sermoviedown.pw/Series/2026/Shetland/S11/720x265/Shetland.S11E04.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
+                          "https://dl11.sermoviedown.pw/Series/2026/Shetland/S11/720x265/Shetland.S11E04.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2026/Shetland/S11/720x265/Shetland.S11E05.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
                         ]
                       }
                     },
@@ -53009,7 +53392,8 @@
                       "https://dl11.sermoviedown.pw/Series/2026/Shetland/Sub/Shetland.S11E01.fa.srt",
                       "https://dl11.sermoviedown.pw/Series/2026/Shetland/Sub/Shetland.S11E02.fa.srt",
                       "https://dl11.sermoviedown.pw/Series/2026/Shetland/Sub/Shetland.S11E03.srt",
-                      "https://dl11.sermoviedown.pw/Series/2026/Shetland/Sub/Shetland.S11E04.fa.srt"
+                      "https://dl11.sermoviedown.pw/Series/2026/Shetland/Sub/Shetland.S11E04.fa.srt",
+                      "https://dl11.sermoviedown.pw/Series/2026/Shetland/Sub/Shetland.S11E05.srt"
                     ]
                   }
                 },
@@ -53351,7 +53735,8 @@
                           "https://dl11.sermoviedown.pw/Series/2026/The.Fall.and.Rise.of.Reggie.Dinkins/S2/720x265/The.Fall.and.Rise.of.Reggie.Dinkins.S02E02.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2026/The.Fall.and.Rise.of.Reggie.Dinkins/S2/720x265/The.Fall.and.Rise.of.Reggie.Dinkins.S02E03.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
                           "https://dl11.sermoviedown.pw/Series/2026/The.Fall.and.Rise.of.Reggie.Dinkins/S2/720x265/The.Fall.and.Rise.of.Reggie.Dinkins.S02E04.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
-                          "https://dl11.sermoviedown.pw/Series/2026/The.Fall.and.Rise.of.Reggie.Dinkins/S2/720x265/The.Fall.and.Rise.of.Reggie.Dinkins.S02E05.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
+                          "https://dl11.sermoviedown.pw/Series/2026/The.Fall.and.Rise.of.Reggie.Dinkins/S2/720x265/The.Fall.and.Rise.of.Reggie.Dinkins.S02E05.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv",
+                          "https://dl11.sermoviedown.pw/Series/2026/The.Fall.and.Rise.of.Reggie.Dinkins/S2/720x265/The.Fall.and.Rise.of.Reggie.Dinkins.S02E06.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.Sermovie.mkv"
                         ]
                       }
                     },
@@ -55338,6 +55723,39 @@
                         "folders": {},
                         "files": [
                           "https://dl12.sermoviedown.pw/Movies/2026/Heartland/Web/720x265/Heartland.2026.10bit.720p.WEB-DL.x265.PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
+              "Hershey/": {
+                "url": "https://dl12.sermoviedown.pw/Movies/2026/Hershey/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl12.sermoviedown.pw/Movies/2026/Hershey/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl12.sermoviedown.pw/Movies/2026/Hershey/Sub/Hershey.2026.srt"
+                    ]
+                  },
+                  "Web/": {
+                    "url": "https://dl12.sermoviedown.pw/Movies/2026/Hershey/Web/",
+                    "folders": {
+                      "1080x265/": {
+                        "url": "https://dl12.sermoviedown.pw/Movies/2026/Hershey/Web/1080x265/",
+                        "folders": {},
+                        "files": [
+                          "https://dl12.sermoviedown.pw/Movies/2026/Hershey/Web/1080x265/Hershey.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720/": {
+                        "url": "https://dl12.sermoviedown.pw/Movies/2026/Hershey/Web/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl12.sermoviedown.pw/Movies/2026/Hershey/Web/720/Hershey.2026.720p.WEBRip.x264.AAC-YTS.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
