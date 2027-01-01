@@ -977,6 +977,32 @@
                   "https://dl2.sermoviedown.pw/Movies/2026/A.Private.Life/A.Private.Life.2025.720p.WEB-DL.10bit.6CH.x265-PSA.SoftSub.Sermovie.mkv"
                 ]
               },
+              "ADm/": {
+                "url": "https://dl2.sermoviedown.pw/Movies/2026/ADm/",
+                "folders": {
+                  "Hd/": {
+                    "url": "https://dl2.sermoviedown.pw/Movies/2026/ADm/Hd/",
+                    "folders": {
+                      "1080x265/": {
+                        "url": "https://dl2.sermoviedown.pw/Movies/2026/ADm/Hd/1080x265/",
+                        "folders": {},
+                        "files": [
+                          "https://dl2.sermoviedown.pw/Movies/2026/ADm/Hd/1080x265/ADm.2026.iNT.1080p.10bit.HDRip.2CH.x265.HEVC.PSA.Sermovie.mkv"
+                        ]
+                      },
+                      "720x265/": {
+                        "url": "https://dl2.sermoviedown.pw/Movies/2026/ADm/Hd/720x265/",
+                        "folders": {},
+                        "files": [
+                          "https://dl2.sermoviedown.pw/Movies/2026/ADm/Hd/720x265/ADm.2026.iNT.720p.10bit.HDRip.2CH.x265.HEVC.PSA.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
               "Anaconda/": {
                 "url": "https://dl2.sermoviedown.pw/Movies/2026/Anaconda/",
                 "folders": {},
@@ -34306,6 +34332,39 @@
                         "folders": {},
                         "files": [
                           "https://dl5.sermoviedown.pw/Movies/2026/Mayday/WEB-DL/720x265/Mayday.2026.10bit.720p.x265.WEB-DL.6CH.PSA.SoftSub.Sermovie.mkv"
+                        ]
+                      }
+                    },
+                    "files": []
+                  }
+                },
+                "files": []
+              },
+              "Minotaur/": {
+                "url": "https://dl5.sermoviedown.pw/Movies/2026/Minotaur/",
+                "folders": {
+                  "Sub/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/Minotaur/Sub/",
+                    "folders": {},
+                    "files": [
+                      "https://dl5.sermoviedown.pw/Movies/2026/Minotaur/Sub/Minotaur.2026..srt"
+                    ]
+                  },
+                  "Web/": {
+                    "url": "https://dl5.sermoviedown.pw/Movies/2026/Minotaur/Web/",
+                    "folders": {
+                      "1080/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/Minotaur/Web/1080/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/Minotaur/Web/1080/Minotaur.2026.1080p.WEBRip.x264.AAC-YTS.SoftSub.Sermovie.mkv"
+                        ]
+                      },
+                      "720/": {
+                        "url": "https://dl5.sermoviedown.pw/Movies/2026/Minotaur/Web/720/",
+                        "folders": {},
+                        "files": [
+                          "https://dl5.sermoviedown.pw/Movies/2026/Minotaur/Web/720/Minotaur.2026.720p.WEBRip.x264.AAC-YTS.SoftSub.Sermovie.mkv"
                         ]
                       }
                     },
